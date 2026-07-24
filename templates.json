@@ -1,0 +1,195 @@
+{
+  "templates": [
+    {
+      "name": "Chalhoub stocktake creation notification",
+      "slug": "chalhoub-stocktake-creation-notification",
+      "subject": "Altavant Alert - Stocktaking files Imported Successfully for Store ID 3003 with Count ID 3323",
+      "previewText": "Stocktaking files Imported Successfully",
+      "editorJson": {
+        "type": "doc",
+        "content": [
+          {
+            "type": "container",
+            "content": [
+              {
+                "type": "paragraph",
+                "attrs": {
+                  "style": "",
+                  "alignment": null,
+                  "class": ""
+                },
+                "content": [
+                  {
+                    "type": "text",
+                    "text": "Hello! Stocktaking files for "
+                  },
+                  {
+                    "type": "text",
+                    "marks": [
+                      {
+                        "type": "bold"
+                      }
+                    ],
+                    "text": "Store ID {{store_id}}"
+                  },
+                  {
+                    "type": "text",
+                    "text": " with "
+                  },
+                  {
+                    "type": "text",
+                    "marks": [
+                      {
+                        "type": "bold"
+                      }
+                    ],
+                    "text": "Count ID {{count_id}}"
+                  },
+                  {
+                    "type": "text",
+                    "text": " has been "
+                  },
+                  {
+                    "type": "text",
+                    "marks": [
+                      {
+                        "type": "bold"
+                      }
+                    ],
+                    "text": "IMPORTED SUCCESSFULLY "
+                  },
+                  {
+                    "type": "text",
+                    "text": "with no errors."
+                  },
+                  {
+                    "type": "hardBreak"
+                  }
+                ]
+              },
+              {
+                "type": "paragraph",
+                "attrs": {
+                  "style": "",
+                  "alignment": null,
+                  "class": ""
+                },
+                "content": [
+                  {
+                    "type": "text",
+                    "marks": [
+                      {
+                        "type": "italic"
+                      }
+                    ],
+                    "text": "Please correct and upload a new file to correct the error. If you're not able to download the report. Kindly send an email to support@altavantconsutling.com for assistance."
+                  }
+                ]
+              },
+              {
+                "type": "paragraph",
+                "attrs": {
+                  "style": "",
+                  "alignment": null,
+                  "class": ""
+                },
+                "content": [
+                  {
+                    "type": "text",
+                    "marks": [
+                      {
+                        "type": "italic"
+                      }
+                    ],
+                    "text": "This is an automated email. Please do not reply."
+                  }
+                ]
+              }
+            ]
+          }
+        ]
+      },
+      "html": "<!DOCTYPE html PUBLIC \"-//W3C//DTD XHTML 1.0 Transitional//EN\" \"http://www.w3.org/TR/xhtml1/DTD/xhtml1-transitional.dtd\">\n<html dir=\"ltr\" lang=\"en\">\n  <head>\n    <meta content=\"width=device-width\" name=\"viewport\" />\n    <meta content=\"text/html; charset=UTF-8\" http-equiv=\"Content-Type\" />\n    <meta name=\"x-apple-disable-message-reformatting\" />\n    <meta content=\"IE=edge\" http-equiv=\"X-UA-Compatible\" />\n    <meta name=\"x-apple-disable-message-reformatting\" />\n    <meta\n      content=\"telephone=no,address=no,email=no,date=no,url=no\"\n      name=\"format-detection\" />\n    <style>\n      @media (prefers-color-scheme: dark){li::marker{color:#c4c4c4}}\n    </style>\n  </head>\n  <body dir=\"ltr\" lang=\"en\" style=\"background-color:#ffffff;margin:0;padding:0\">\n    <!--$--><!--html--><!--head--><!--body-->\n    <table\n      border=\"0\"\n      width=\"100%\"\n      cellpadding=\"0\"\n      cellspacing=\"0\"\n      role=\"presentation\"\n      align=\"center\">\n      <tbody>\n        <tr>\n          <td\n            dir=\"ltr\"\n            lang=\"en\"\n            style=\"margin:0;padding:0;font-family:-apple-system, BlinkMacSystemFont, &#x27;Segoe UI&#x27;, &#x27;Roboto&#x27;, &#x27;Oxygen&#x27;, &#x27;Ubuntu&#x27;, &#x27;Cantarell&#x27;, &#x27;Fira Sans&#x27;, &#x27;Droid Sans&#x27;, &#x27;Helvetica Neue&#x27;, sans-serif;font-size:1em;min-height:100%;line-height:155%;background-color:#ffffff\">\n            <table\n              align=\"left\"\n              width=\"100%\"\n              border=\"0\"\n              cellpadding=\"0\"\n              cellspacing=\"0\"\n              role=\"presentation\"\n              style=\"max-width:600px;align:left;width:100%;color:#000000;background-color:#ffffff;border-radius:0px;border-color:#000000;line-height:155%\">\n              <tbody>\n                <tr style=\"width:100%\">\n                  <td\n                    style=\"padding-top:0px;padding-right:0px;padding-bottom:0px;padding-left:0px\">\n                    <p\n                      style=\"margin:0;padding:0;font-size:1em;padding-top:0.5em;padding-bottom:0.5em\">\n                      Hello! Stocktaking files for\n                      <strong>Store ID {{store_id}}</strong> with\n                      <strong>Count ID {{count_id}}</strong> has been\n                      <strong>IMPORTED SUCCESSFULLY </strong>with no errors.<br />\n                    </p>\n                    <p\n                      style=\"margin:0;padding:0;font-size:1em;padding-top:0.5em;padding-bottom:0.5em\">\n                      <em\n                        >Please correct and upload a new file to correct the\n                        error. If you&#x27;re not able to download the report.\n                        Kindly send an email to support@altavantconsutling.com\n                        for assistance.</em\n                      >\n                    </p>\n                    <p\n                      style=\"margin:0;padding:0;font-size:1em;padding-top:0.5em;padding-bottom:0.5em\">\n                      <em>This is an automated email. Please do not reply.</em>\n                    </p>\n                  </td>\n                </tr>\n              </tbody>\n            </table>\n          </td>\n        </tr>\n      </tbody>\n    </table>\n    <!--/$-->\n  </body>\n</html>",
+      "text": "Hello! Stocktaking files for Store ID {{store_id}} with Count ID {{count_id}} has been IMPORTED SUCCESSFULLY with no errors.\n\n\nPlease correct and upload a new file to correct the error. If you're not able to download the report. Kindly send an email to support@altavantconsutling.com for assistance.\n\nThis is an automated email. Please do not reply.",
+      "variables": [
+        {
+          "key": "store_id",
+          "label": "Store code",
+          "type": "scalar",
+          "fallback": "12345",
+          "required": false
+        },
+        {
+          "key": "count_id",
+          "label": "Count id",
+          "type": "scalar",
+          "fallback": "5555",
+          "required": false
+        }
+      ],
+      "id": "b7289c26-4e28-4c11-901b-09ce248b9e88",
+      "createdAt": "2026-07-24T10:18:23.122Z",
+      "updatedAt": "2026-07-24T11:03:07.440Z"
+    },
+    {
+      "name": "with array",
+      "slug": "with-array",
+      "subject": "Welcome, {{firstName}}",
+      "previewText": "Your account is ready",
+      "editorJson": {
+        "type": "doc",
+        "content": [
+          {
+            "type": "container",
+            "content": [
+              {
+                "type": "paragraph",
+                "attrs": {
+                  "style": "",
+                  "alignment": null,
+                  "class": ""
+                },
+                "content": [
+                  {
+                    "type": "text",
+                    "text": "{{firstName}}'s favourite"
+                  },
+                  {
+                    "type": "hardBreak"
+                  },
+                  {
+                    "type": "hardBreak"
+                  },
+                  {
+                    "type": "text",
+                    "text": "{{list}}"
+                  }
+                ]
+              }
+            ]
+          }
+        ]
+      },
+      "html": "<!DOCTYPE html PUBLIC \"-//W3C//DTD XHTML 1.0 Transitional//EN\" \"http://www.w3.org/TR/xhtml1/DTD/xhtml1-transitional.dtd\">\n<html dir=\"ltr\" lang=\"en\">\n  <head>\n    <meta content=\"width=device-width\" name=\"viewport\" />\n    <meta content=\"text/html; charset=UTF-8\" http-equiv=\"Content-Type\" />\n    <meta name=\"x-apple-disable-message-reformatting\" />\n    <meta content=\"IE=edge\" http-equiv=\"X-UA-Compatible\" />\n    <meta name=\"x-apple-disable-message-reformatting\" />\n    <meta\n      content=\"telephone=no,address=no,email=no,date=no,url=no\"\n      name=\"format-detection\" />\n    <style>\n      @media (prefers-color-scheme: dark){li::marker{color:#c4c4c4}}\n    </style>\n  </head>\n  <body dir=\"ltr\" lang=\"en\" style=\"background-color:#ffffff;margin:0;padding:0\">\n    <!--$--><!--html--><!--head--><!--body-->\n    <table\n      border=\"0\"\n      width=\"100%\"\n      cellpadding=\"0\"\n      cellspacing=\"0\"\n      role=\"presentation\"\n      align=\"center\">\n      <tbody>\n        <tr>\n          <td\n            dir=\"ltr\"\n            lang=\"en\"\n            style=\"margin:0;padding:0;font-family:-apple-system, BlinkMacSystemFont, &#x27;Segoe UI&#x27;, &#x27;Roboto&#x27;, &#x27;Oxygen&#x27;, &#x27;Ubuntu&#x27;, &#x27;Cantarell&#x27;, &#x27;Fira Sans&#x27;, &#x27;Droid Sans&#x27;, &#x27;Helvetica Neue&#x27;, sans-serif;font-size:1em;min-height:100%;line-height:155%;background-color:#ffffff\">\n            <table\n              align=\"left\"\n              width=\"100%\"\n              border=\"0\"\n              cellpadding=\"0\"\n              cellspacing=\"0\"\n              role=\"presentation\"\n              style=\"max-width:600px;align:left;width:100%;color:#000000;background-color:#ffffff;border-radius:0px;border-color:#000000;line-height:155%\">\n              <tbody>\n                <tr style=\"width:100%\">\n                  <td\n                    style=\"padding-top:0px;padding-right:0px;padding-bottom:0px;padding-left:0px\">\n                    <p\n                      style=\"margin:0;padding:0;font-size:1em;padding-top:0.5em;padding-bottom:0.5em\">\n                      {{firstName}}&#x27;s favourite<br /><br />{{list}}\n                    </p>\n                  </td>\n                </tr>\n              </tbody>\n            </table>\n          </td>\n        </tr>\n      </tbody>\n    </table>\n    <!--/$-->\n  </body>\n</html>",
+      "text": "{{firstName}}'s favourite\n\n{{list}}",
+      "variables": [
+        {
+          "key": "firstName",
+          "label": "First name",
+          "type": "scalar",
+          "fallback": "there",
+          "required": false
+        },
+        {
+          "key": "list",
+          "label": "list",
+          "type": "array",
+          "required": false
+        }
+      ],
+      "id": "6247da64-4853-4a2a-bebe-8b381ab22872",
+      "createdAt": "2026-07-24T11:07:04.794Z",
+      "updatedAt": "2026-07-24T11:09:46.867Z"
+    }
+  ]
+}
