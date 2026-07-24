@@ -3,7 +3,7 @@
     {
       "name": "Chalhoub stocktake creation notification",
       "slug": "chalhoub-stocktake-creation-notification",
-      "subject": "Altavant Alert - Stocktaking files Imported Successfully for Store ID 3003 with Count ID 3323",
+      "subject": "Altavant Alert - Stocktaking files Imported Successfully for Store ID {{store_id}} with Count ID {{count_id}}",
       "previewText": "Stocktaking files Imported Successfully",
       "editorJson": {
         "type": "doc",
@@ -129,7 +129,7 @@
       ],
       "id": "b7289c26-4e28-4c11-901b-09ce248b9e88",
       "createdAt": "2026-07-24T10:18:23.122Z",
-      "updatedAt": "2026-07-24T11:03:07.440Z"
+      "updatedAt": "2026-07-24T11:46:37.583Z"
     },
     {
       "name": "with array",
